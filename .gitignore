@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated images
+*.jpg
+*.png
+*.jpeg
+
+# OS
+.DS_Store
+
+# Models
+models/*.onnx
+models/*.task
